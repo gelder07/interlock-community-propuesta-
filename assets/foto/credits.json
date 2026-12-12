@@ -1,0 +1,50 @@
+[
+ {
+  "file": "assets/foto/granada-colonial.jpg",
+  "media": "image",
+  "ref": "openverse:bcf79759-bd1b-404b-a7d1-4dbd66ebb3e2",
+  "title": "Calles de Granada en Nicaragua",
+  "creator": "ElmerGuevara",
+  "creatorUrl": "https://commons.wikimedia.org/wiki/User:ElmerGuevara",
+  "date": null,
+  "license": "CC BY-SA 3.0",
+  "licenseCode": "by-sa",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "creditRequired": true,
+  "page": "https://commons.wikimedia.org/w/index.php?curid=25453666",
+  "via": "Wikimedia Commons",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Calles_de_Granada_en_Nicaragua.JPG/1920px-Calles_de_Granada_en_Nicaragua.JPG",
+  "width": 1920,
+  "height": 1280,
+  "bytes": 575746,
+  "credit": "\"Calles de Granada en Nicaragua\" by ElmerGuevara, CC BY-SA 3.0, via Wikimedia Commons",
+  "notes": [
+   "Share-alike: an altered version (recoloured, combined with other pictures) must be shared under the same licence."
+  ],
+  "saved": "2026-12-12T02:30:51.324Z"
+ },
+ {
+  "file": "assets/foto/granada-calle.jpg",
+  "media": "image",
+  "ref": "openverse:faaf15e2-12fa-4cec-9d6a-2c3619d8d20e",
+  "title": "Calle la Libertad - panoramio",
+  "creator": "pr47",
+  "creatorUrl": "https://web.archive.org/web/20161031194136/http://www.panoramio.com/user/6066077?with_photo_id=127274714",
+  "date": null,
+  "license": "CC BY-SA 3.0",
+  "licenseCode": "by-sa",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "creditRequired": true,
+  "page": "https://commons.wikimedia.org/w/index.php?curid=60255253",
+  "via": "Wikimedia Commons",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Calle_la_Libertad_-_panoramio.jpg/1920px-Calle_la_Libertad_-_panoramio.jpg",
+  "width": 1920,
+  "height": 1440,
+  "bytes": 553358,
+  "credit": "\"Calle la Libertad - panoramio\" by pr47, CC BY-SA 3.0, via Wikimedia Commons",
+  "notes": [
+   "Share-alike: an altered version (recoloured, combined with other pictures) must be shared under the same licence."
+  ],
+  "saved": "2026-12-12T02:30:51.912Z"
+ }
+]
